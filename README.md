@@ -176,6 +176,7 @@ Solutions are posted here using <a href="https://github.com/SahilKasare/CodeComm
 | [3474-lexicographically-smallest-generated-string](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/3474-lexicographically-smallest-generated-string/) | Hard |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
@@ -410,6 +411,7 @@ Solutions are posted here using <a href="https://github.com/SahilKasare/CodeComm
 | [1861-rotating-the-box](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1861-rotating-the-box/) | Medium |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3643-flip-square-submatrix-vertically](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
