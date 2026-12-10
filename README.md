@@ -43,6 +43,7 @@ Solutions are posted here using <a href="https://github.com/SahilKasare/CodeComm
 | [2089-find-target-indices-after-sorting-array](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2463-minimum-total-distance-traveled](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2463-minimum-total-distance-traveled/) | Hard |
@@ -199,6 +200,7 @@ Solutions are posted here using <a href="https://github.com/SahilKasare/CodeComm
 | [2069-walking-robot-simulation-ii](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2069-walking-robot-simulation-ii/) | Medium |
 | [2075-decode-the-slanted-ciphertext](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2075-decode-the-slanted-ciphertext/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2751-robot-collisions](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2751-robot-collisions/) | Hard |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
@@ -250,6 +252,7 @@ Solutions are posted here using <a href="https://github.com/SahilKasare/CodeComm
 | [1357-apply-discount-every-n-orders](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1980-find-unique-binary-string/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2615-sum-of-distances](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2615-sum-of-distances/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2747-count-zero-request-servers/) | Medium |
