@@ -39,6 +39,7 @@ Solutions are posted here using <a href="https://github.com/SahilKasare/CodeComm
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
 | [1914-cyclically-rotating-a-grid](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1980-find-unique-binary-string/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -138,6 +139,7 @@ Solutions are posted here using <a href="https://github.com/SahilKasare/CodeComm
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
 | [1914-cyclically-rotating-a-grid](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2573-find-the-string-with-lcp](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2573-find-the-string-with-lcp/) | Hard |
 | [2906-construct-product-matrix](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2906-construct-product-matrix/) | Medium |
@@ -477,6 +479,7 @@ Solutions are posted here using <a href="https://github.com/SahilKasare/CodeComm
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1722-minimize-hamming-distance-after-swap-operations/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
@@ -495,6 +498,7 @@ Solutions are posted here using <a href="https://github.com/SahilKasare/CodeComm
 | [1267-count-servers-that-communicate](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/SahilKasare/Leetcode-Solutions/tree/main/3629-minimum-jumps-to-reach-end-via-prime-teleportation/) | Medium |
 ## Linked List
